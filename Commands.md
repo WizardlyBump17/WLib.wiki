@@ -50,7 +50,7 @@ public class Commands {
    
    @Command(execution = "command color <color>")
    public void color(GenericSender sender, String color) {
-	   sender.sendMessage(color.replace('&', '§') + "Hello world but with custom color!");
+      sender.sendMessage(color.replace('&', '§') + "Hello world but with custom color!");
    }
 }
 ```
