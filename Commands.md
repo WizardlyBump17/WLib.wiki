@@ -1,7 +1,7 @@
 
 # Commands
 
-The command system is provided by the [com.wizardlybump17.wlib.command](https://github.com/WizardlyBump17/WLib/tree/main/core/src/main/java/com/wizardlybump17/wlib/command) package in the [core](https://github.com/WizardlyBump17/WLib/tree/main/core) module.
+The command system is provided by the [com.wizardlybump17.wlib.command](https://github.com/WizardlyBump17/WLib/tree/main/commands/src/main/java/com/wizardlybump17/wlib/command) package in the [commands](https://github.com/WizardlyBump17/WLib/tree/main/commands/) module.
 To create a command is very simple. The only things you will need is your JavaPlugin and the class where the command is in.
 
 Firstly, we need to create the command. For organizational reasons, we will create a new class for it.
