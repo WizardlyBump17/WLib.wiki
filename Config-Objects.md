@@ -72,3 +72,10 @@ Example string: `'&cI am a red text with a <#5e0b73>purple hex color'`
 # Material
 The material is generally the item type or block type. They are listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).<br>
 If you need it for a specific version, choose it [here](https://helpch.at/docs/) and search for the Material.
+
+# Enchantment
+The enchantment is a Minecraft enchantment. Have this format: `namespace:enchantment`.<br>
+Example enchantment: `minecraft:sharpness`
+
+# ItemFlag
+The item flag for an item. They are listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html).
