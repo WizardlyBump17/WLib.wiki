@@ -2,10 +2,10 @@
 An object can be anything. The contents below this are valid objects.
 
 # int
-An int is a number without a floating point. They can be negative. An int range is -2147483648 to 2147483647.
+An int is a number without a floating point. They can be negative. Its range is -2147483648 to 2147483647.
 
 # long
-A long is a number without a floating point. They can be negative. A long range is -9223372036854775808 to 9223372036854775807.
+A long is a number without a floating point. They can be negative. Its range is -9223372036854775808 to 9223372036854775807.
 
 # double
 A double is a number with floating point. Some objects require a double but they don't require the floating point, some objects needs the floating point. The double range is 4.94065645841246544e-324 to 1.79769313486231570e+308.
@@ -71,10 +71,10 @@ Example string: `'&cI am a red text with a <#5e0b73>purple hex color'`
 
 # Material
 The material is generally the item type or block type. They are listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).<br>
-If you need it for a specific version, choose it [here](https://helpch.at/docs/) and search for the Material.
+If you need it for a specific version, choose it [here](https://helpch.at/docs/) and search for the Material enum.
 
 # Enchantment
-The enchantment is a Minecraft enchantment. Have this format: `namespace:enchantment`.<br>
+The enchantment is a Minecraft enchantment. They have this format: `namespace:enchantment`.<br>
 Example enchantment: `minecraft:sharpness`
 
 # ItemFlag
