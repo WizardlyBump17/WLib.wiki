@@ -28,7 +28,8 @@ A boolean can have the `true` and `false` value.
 | nbt-tags | [Map](#map)\<[String](#string), [Object](#object)\> | test:key_here: value | The nbt tags of the item. Optional |
 | unbreakable | [boolean](#boolean) | false | If the item is unbreakable. Optional |
 | skull | [UUID](#uuid) or [String](#string) | Player UUID or skull url | The skull of the item. The `type` must be `PLAYER_HEAD`. Optional |
-| custom-data | [Map](#map)<[Object](#object), [Object](#object)> | key: value | The custom data of the item. They are not saved in the item. Optional |
+| custom-model-data | [int](#int) | 3000 | The CustomModelData for the item, is generally used for custom textures. Optional |
+| custom-data | [Map](#map)<[Object](#object), [Object](#object)> | key: value | The custom data of the item. They are not saved in the item. Planned to be removed. Do not mix it with the `custom-model-data`, they are different things. Optional |
 
 # Map
 A map obeys the `key: value` format. The key and value types are specified by each object.<br>
