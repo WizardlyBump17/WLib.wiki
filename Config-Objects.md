@@ -30,6 +30,7 @@ A boolean can have the `true` and `false` value.
 | skull | [UUID](#uuid) or [String](#string) | Player UUID or skull url | The skull of the item. The `type` must be `PLAYER_HEAD`. Optional |
 | custom-model-data | [int](#int) | 3000 | The CustomModelData for the item, is generally used for custom textures. Optional |
 | custom-data | [Map](#map)<[Object](#object), [Object](#object)> | key: value | The custom data of the item. They are not saved in the item. Planned to be removed. Do not mix it with the `custom-model-data`, they are different things. Optional |
+| glow | [boolean](#boolean) | true | If the item should receive a dummy enchantment to receive the item glint. Optional |
 
 # Map
 A map obeys the `key: value` format. The key and value types are specified by each object.<br>
